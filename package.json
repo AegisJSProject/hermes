@@ -79,6 +79,6 @@
     "@shgysk8zer0/http-server": "^1.1.2",
     "@shgysk8zer0/importmap": "^1.8.18",
     "eslint": "^10.2.0",
-    "rollup": "^4.60.1"
+    "rollup": "^5.1.0"
   }
 }
